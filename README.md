@@ -1,6 +1,6 @@
 # Sikka
 
-Study opportunities for Egyptian students: https://sikka.atefmohamed.com/
+Study opportunities for African and Arab students: https://sikka.atefmohamed.com/
 
 This is the finished site. It has no server and no accounts. A visitor's level and saved applications stay in their own browser.
 
